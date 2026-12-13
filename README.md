@@ -19,6 +19,23 @@ Here are some ideas to get you started:
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=harshitpal25&label=Profile%20views&color=0e75b6&style=flat" alt="harshitpal25" /> </p>
 
+## Selected security contributions
+
+| Project | What I contributed |
+| --- | --- |
+| [CERT Polska · Karton Dashboard](https://github.com/CERT-Polska/karton-dashboard/pull/95) | Restricted downloads to resources associated with the requested task. The server checks that relationship before returning a file. |
+| [Volcano · AgentCube](https://github.com/volcano-sh/agentcube/pull/328) | Added tests for sandbox directory creation. They cover normal operations inside the workspace and verify that paths leading outside it are blocked. |
+| [CERT Polska · Artemis](https://github.com/CERT-Polska/Artemis/pull/2544) | Switched API token validation to Python’s `hmac.compare_digest`. |
+
+## Building and maintaining applications
+
+At Amar Packers, I worked on a manufacturing ERP using MongoDB, Express, React and Node.js. I implemented [role-based access in the backend](https://github.com/amar-packers-erp/erp-backend/pull/20) and [updated the React interface](https://github.com/amar-packers-erp/erp-frontend/pull/30) so each role sees the actions available to it.
+
+In [AgentCube’s token cache](https://github.com/volcano-sh/agentcube/pull/334), I changed how lookups handle expired entries so the cache removes them when encountered.
+
+## Other interests
+
+I’ve mentored open-source contributors through GirlScript Summer of Code. I also enjoy cryptography, forensics and OSINT challenges in CTFs.
 <h3 align="left">Connect with me:</h3>
 <!-- <p align="center">
 <a href="https://www.linkedin.com/in/harshit-pal-9b175a346/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/harshit-pal-9b175a346/" height="30" width="40" /></a>
