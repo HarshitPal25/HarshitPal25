@@ -45,7 +45,7 @@ I’ve mentored open-source contributors through GirlScript Summer of Code. I al
 <a href="https://www.leetcode.com/harshit_darkangel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="harshit_darkangel" height="30" width="40" /></a>
 </p> --> -->
 <p align="center">
-  📫 <a href="mailto:harshit13082006.pal@gmail.com">harshit13082006.pal@gmail.com</a> •
+  📫 <a href="mailto:dev.harshitpal@gmail.com">dev.harshitpal@gmail.com</a> •
   💼 <a href="https://www.linkedin.com/in/harshit-pal-9b175a346/">LinkedIn</a> •
   🧑‍💻 <a href="https://github.com/harshitpal25">GitHub</a>
 </p>
