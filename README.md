@@ -53,7 +53,7 @@ I’ve mentored open-source contributors through GirlScript Summer of Code. I al
 <h3 align="left">Languages and Tools:</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=go,kubernetes,docker,prometheus,linux,git,html,css,python,c,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=docker,prometheus,linux,git,html,css,python,c,bash&theme=dark" />
 </p>
 
 
